@@ -1,0 +1,4 @@
+The user must first run the scanner.cpp in the main folder
+where the user must then enter the file or folder path he/she wants to verify
+the scanner.cpp program then executes checking for the predefined terms in the rules folder for different types of malware.
+if there is any match then it prints malware detected else it is safe
